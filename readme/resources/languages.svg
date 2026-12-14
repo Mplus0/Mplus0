@@ -9,7 +9,7 @@
     <g transform="translate(28 76)">
       <clipPath id="language-bar-clip"><rect width="464" height="14" rx="7"/></clipPath>
       <rect width="464" height="14" rx="7" fill="#eaeef2"/>
-      <g clip-path="url(#language-bar-clip)"><rect x="0.00" y="0" width="209.68" height="14" fill="#f34b7d" stroke="#ffffff" stroke-width="1"/><rect x="209.68" y="0" width="106.85" height="14" fill="#3572A5" stroke="#ffffff" stroke-width="1"/><rect x="316.54" y="0" width="79.60" height="14" fill="#555555" stroke="#ffffff" stroke-width="1"/><rect x="396.14" y="0" width="32.89" height="14" fill="#e34c26" stroke="#ffffff" stroke-width="1"/><rect x="429.03" y="0" width="9.08" height="14" fill="#6e7781" stroke="#ffffff" stroke-width="1"/><rect x="438.11" y="0" width="5.63" height="14" fill="#6e7781" stroke="#ffffff" stroke-width="1"/></g>
+      <g clip-path="url(#language-bar-clip)"><rect x="0.00" y="0" width="209.72" height="14" fill="#f34b7d" stroke="#ffffff" stroke-width="1"/><rect x="209.72" y="0" width="106.87" height="14" fill="#3572A5" stroke="#ffffff" stroke-width="1"/><rect x="316.59" y="0" width="79.62" height="14" fill="#555555" stroke="#ffffff" stroke-width="1"/><rect x="396.21" y="0" width="32.85" height="14" fill="#e34c26" stroke="#ffffff" stroke-width="1"/><rect x="429.06" y="0" width="9.08" height="14" fill="#6e7781" stroke="#ffffff" stroke-width="1"/><rect x="438.14" y="0" width="5.63" height="14" fill="#6e7781" stroke="#ffffff" stroke-width="1"/></g>
     </g>
     
     <circle cx="34" cy="113" r="5.5" fill="#f34b7d"/>
