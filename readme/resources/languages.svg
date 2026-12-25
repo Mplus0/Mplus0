@@ -9,32 +9,32 @@
     <g transform="translate(28 76)">
       <clipPath id="language-bar-clip"><rect width="464" height="14" rx="7"/></clipPath>
       <rect width="464" height="14" rx="7" fill="#eaeef2"/>
-      <g clip-path="url(#language-bar-clip)"><rect x="0.00" y="0" width="230.08" height="14" fill="#f34b7d" stroke="#ffffff" stroke-width="1"/><rect x="230.08" y="0" width="116.14" height="14" fill="#3572A5" stroke="#ffffff" stroke-width="1"/><rect x="346.22" y="0" width="46.15" height="14" fill="#555555" stroke="#ffffff" stroke-width="1"/><rect x="392.37" y="0" width="35.83" height="14" fill="#e34c26" stroke="#ffffff" stroke-width="1"/><rect x="428.20" y="0" width="9.96" height="14" fill="#6e7781" stroke="#ffffff" stroke-width="1"/><rect x="438.16" y="0" width="6.18" height="14" fill="#6e7781" stroke="#ffffff" stroke-width="1"/></g>
+      <g clip-path="url(#language-bar-clip)"><rect x="0.00" y="0" width="231.39" height="14" fill="#f34b7d" stroke="#ffffff" stroke-width="1"/><rect x="231.39" y="0" width="113.99" height="14" fill="#3572A5" stroke="#ffffff" stroke-width="1"/><rect x="345.39" y="0" width="46.56" height="14" fill="#555555" stroke="#ffffff" stroke-width="1"/><rect x="391.95" y="0" width="36.04" height="14" fill="#e34c26" stroke="#ffffff" stroke-width="1"/><rect x="427.99" y="0" width="10.02" height="14" fill="#6e7781" stroke="#ffffff" stroke-width="1"/><rect x="438.01" y="0" width="6.21" height="14" fill="#6e7781" stroke="#ffffff" stroke-width="1"/></g>
     </g>
     
     <circle cx="34" cy="113" r="5.5" fill="#f34b7d"/>
     <text x="48" y="118" fill="#57606a" font-size="14" font-weight="600">C++</text>
-    <text x="492" y="118" fill="#6e7781" font-size="13" text-anchor="end">49.6%</text>
+    <text x="492" y="118" fill="#6e7781" font-size="13" text-anchor="end">49.9%</text>
     <rect x="28" y="131" width="464" height="12" rx="6" fill="#eaeef2"/>
-    <rect x="28" y="131" width="230.1" height="12" rx="6" fill="#f34b7d"/>
+    <rect x="28" y="131" width="231.4" height="12" rx="6" fill="#f34b7d"/>
     <circle cx="34" cy="161" r="5.5" fill="#3572A5"/>
     <text x="48" y="166" fill="#57606a" font-size="14" font-weight="600">Python</text>
-    <text x="492" y="166" fill="#6e7781" font-size="13" text-anchor="end">25.0%</text>
+    <text x="492" y="166" fill="#6e7781" font-size="13" text-anchor="end">24.6%</text>
     <rect x="28" y="179" width="464" height="12" rx="6" fill="#eaeef2"/>
-    <rect x="28" y="179" width="116.1" height="12" rx="6" fill="#3572A5"/>
+    <rect x="28" y="179" width="114.0" height="12" rx="6" fill="#3572A5"/>
     <circle cx="34" cy="209" r="5.5" fill="#555555"/>
     <text x="48" y="214" fill="#57606a" font-size="14" font-weight="600">C</text>
-    <text x="492" y="214" fill="#6e7781" font-size="13" text-anchor="end">9.9%</text>
+    <text x="492" y="214" fill="#6e7781" font-size="13" text-anchor="end">10.0%</text>
     <rect x="28" y="227" width="464" height="12" rx="6" fill="#eaeef2"/>
-    <rect x="28" y="227" width="46.2" height="12" rx="6" fill="#555555"/>
+    <rect x="28" y="227" width="46.6" height="12" rx="6" fill="#555555"/>
     <circle cx="34" cy="257" r="5.5" fill="#e34c26"/>
     <text x="48" y="262" fill="#57606a" font-size="14" font-weight="600">HTML</text>
-    <text x="492" y="262" fill="#6e7781" font-size="13" text-anchor="end">7.7%</text>
+    <text x="492" y="262" fill="#6e7781" font-size="13" text-anchor="end">7.8%</text>
     <rect x="28" y="275" width="464" height="12" rx="6" fill="#eaeef2"/>
-    <rect x="28" y="275" width="35.8" height="12" rx="6" fill="#e34c26"/>
+    <rect x="28" y="275" width="36.0" height="12" rx="6" fill="#e34c26"/>
     <circle cx="34" cy="305" r="5.5" fill="#6e7781"/>
     <text x="48" y="310" fill="#57606a" font-size="14" font-weight="600">Solidity</text>
-    <text x="492" y="310" fill="#6e7781" font-size="13" text-anchor="end">2.1%</text>
+    <text x="492" y="310" fill="#6e7781" font-size="13" text-anchor="end">2.2%</text>
     <rect x="28" y="323" width="464" height="12" rx="6" fill="#eaeef2"/>
     <rect x="28" y="323" width="10.0" height="12" rx="6" fill="#6e7781"/>
     <circle cx="34" cy="353" r="5.5" fill="#6e7781"/>
