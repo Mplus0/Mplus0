@@ -9,24 +9,24 @@
     <g transform="translate(28 76)">
       <clipPath id="language-bar-clip"><rect width="464" height="14" rx="7"/></clipPath>
       <rect width="464" height="14" rx="7" fill="#21262d"/>
-      <g clip-path="url(#language-bar-clip)"><rect x="0.00" y="0" width="231.39" height="14" fill="#f34b7d" stroke="#0d1117" stroke-width="1"/><rect x="231.39" y="0" width="113.99" height="14" fill="#3572A5" stroke="#0d1117" stroke-width="1"/><rect x="345.39" y="0" width="46.56" height="14" fill="#555555" stroke="#0d1117" stroke-width="1"/><rect x="391.95" y="0" width="36.04" height="14" fill="#e34c26" stroke="#0d1117" stroke-width="1"/><rect x="427.99" y="0" width="10.02" height="14" fill="#6e7781" stroke="#0d1117" stroke-width="1"/><rect x="438.01" y="0" width="6.21" height="14" fill="#6e7781" stroke="#0d1117" stroke-width="1"/></g>
+      <g clip-path="url(#language-bar-clip)"><rect x="0.00" y="0" width="231.23" height="14" fill="#f34b7d" stroke="#0d1117" stroke-width="1"/><rect x="231.23" y="0" width="114.25" height="14" fill="#3572A5" stroke="#0d1117" stroke-width="1"/><rect x="345.47" y="0" width="46.53" height="14" fill="#555555" stroke="#0d1117" stroke-width="1"/><rect x="392.00" y="0" width="36.01" height="14" fill="#e34c26" stroke="#0d1117" stroke-width="1"/><rect x="428.02" y="0" width="10.01" height="14" fill="#6e7781" stroke="#0d1117" stroke-width="1"/><rect x="438.03" y="0" width="6.21" height="14" fill="#6e7781" stroke="#0d1117" stroke-width="1"/></g>
     </g>
     
     <circle cx="34" cy="113" r="5.5" fill="#f34b7d"/>
     <text x="48" y="118" fill="#c9d1d9" font-size="14" font-weight="600">C++</text>
-    <text x="492" y="118" fill="#8b949e" font-size="13" text-anchor="end">49.9%</text>
+    <text x="492" y="118" fill="#8b949e" font-size="13" text-anchor="end">49.8%</text>
     <rect x="28" y="131" width="464" height="12" rx="6" fill="#21262d"/>
-    <rect x="28" y="131" width="231.4" height="12" rx="6" fill="#f34b7d"/>
+    <rect x="28" y="131" width="231.2" height="12" rx="6" fill="#f34b7d"/>
     <circle cx="34" cy="161" r="5.5" fill="#3572A5"/>
     <text x="48" y="166" fill="#c9d1d9" font-size="14" font-weight="600">Python</text>
     <text x="492" y="166" fill="#8b949e" font-size="13" text-anchor="end">24.6%</text>
     <rect x="28" y="179" width="464" height="12" rx="6" fill="#21262d"/>
-    <rect x="28" y="179" width="114.0" height="12" rx="6" fill="#3572A5"/>
+    <rect x="28" y="179" width="114.2" height="12" rx="6" fill="#3572A5"/>
     <circle cx="34" cy="209" r="5.5" fill="#555555"/>
     <text x="48" y="214" fill="#c9d1d9" font-size="14" font-weight="600">C</text>
     <text x="492" y="214" fill="#8b949e" font-size="13" text-anchor="end">10.0%</text>
     <rect x="28" y="227" width="464" height="12" rx="6" fill="#21262d"/>
-    <rect x="28" y="227" width="46.6" height="12" rx="6" fill="#555555"/>
+    <rect x="28" y="227" width="46.5" height="12" rx="6" fill="#555555"/>
     <circle cx="34" cy="257" r="5.5" fill="#e34c26"/>
     <text x="48" y="262" fill="#c9d1d9" font-size="14" font-weight="600">HTML</text>
     <text x="492" y="262" fill="#8b949e" font-size="13" text-anchor="end">7.8%</text>
